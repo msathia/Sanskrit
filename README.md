@@ -18,6 +18,8 @@ https://msathia.github.io/Sanskrit/
 - `yantavant-sandhi.html` - detailed rendered story-word notes for यान्तवान्तसन्धिः.
 - `sandhi-special-cases.html` - detailed rendered notes for पूर्वरूपसन्धिः, पररूपसन्धिः, and प्रकृतिभावः.
 - `shatru-shanach.html` - topic notes for शतृ, शानच्, and present participles.
+- `padyapravesha.html` - chanting, word splitting, and worked examples of reading verses in Sanskrit prose order.
+- `possessive-adjectives.html` - मतुप् stems, adjective agreement, and a Bhagavad Gītā example.
 - `styles.css` - shared public page styles.
 Local session context is kept in an ignored `SanskritNotes.md` file and is not published.
 
