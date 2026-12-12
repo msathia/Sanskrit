@@ -20,6 +20,7 @@ https://msathia.github.io/Sanskrit/
 - `shatru-shanach.html` - topic notes for शतृ, शानच्, and present participles.
 - `padyapravesha.html` - chanting, word splitting, and worked examples of reading verses in Sanskrit prose order.
 - `possessive-adjectives.html` - मतुप् stems, adjective agreement, and a Bhagavad Gītā example.
+- `cases-and-questions.html` - noun declension charts, Sanskrit question forms, and English and Tamil case examples.
 - `styles.css` - shared public page styles.
 Local session context is kept in an ignored `SanskritNotes.md` file and is not published.
 

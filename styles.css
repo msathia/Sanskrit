@@ -324,6 +324,75 @@ th {
     overflow-x: auto;
 }
 
+.page-case-reference .table-scroll:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+.page-case-reference .source-paradigm {
+    min-width: 62rem;
+}
+
+.source-paradigm th,
+.source-paradigm td {
+    border: 1px solid var(--line);
+    white-space: nowrap;
+}
+
+.source-paradigm thead th {
+    text-align: center;
+}
+
+.dual-bhyam { background: #fae5a0; }
+.plural-bhyas { background: #d3e8b6; }
+.dual-yos { background: #c8e8f4; }
+.match-neuter { background: #e6e7e5; }
+.singular-alert { background: #f9d1ab; }
+
+.case-patterns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 12px;
+}
+
+.case-patterns > div {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.case-patterns p {
+    margin: 0;
+}
+
+.pattern-samples {
+    flex-shrink: 0;
+    border: 1px solid var(--line);
+    text-align: center;
+}
+
+.pattern-samples span {
+    display: block;
+    padding: 3px 6px;
+}
+
+.pattern-samples span + span {
+    border-top: 1px solid var(--line);
+}
+
+.pattern-or {
+    background: #fff;
+}
+
+.case-translation { min-width: 48rem; }
+.question-paradigm { min-width: 66rem; }
+
+.page-case-reference caption {
+    padding: 6px 0;
+    text-align: left;
+    font-weight: 700;
+}
+
 footer {
     padding: 24px 0 36px;
     color: var(--muted);
